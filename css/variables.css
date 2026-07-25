@@ -1,0 +1,42 @@
+/* 
+    Variables de Identidad Visual - Karla Godoy
+    Diseño: Luxury Wellness / Editorial
+*/
+
+/* 1. Registro de la Fuente Personalizada Ophelia */
+@font-face {
+    font-family: 'Ophelia';
+    src: url('../assets/fonts/OPHELIA.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    /* Paleta Principal */
+    --color-beige: #D0BDAC;
+    --color-cafe: #856654;
+    --color-vino: #713132;
+    --color-rosa-malva: #916066;
+    --color-vino-oscuro: #4F0911;
+    --color-dorado: #C5A059; /* Dorado elegante, uso mínimo */
+    
+    /* Neutros */
+    --color-white: #FFFFFF;
+    --color-off-white: #FAF9F6;
+    --color-text-main: #2C2C2C;
+    --color-text-light: #5E5E5E;
+
+    /* Tipografías */
+    --font-titles: 'Ophelia', 'Cormorant Garamond', serif;
+    --font-subtitles: 'Playfair Display', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+
+    /* Espaciado */
+    --section-padding: 120px 0;
+    --container-width: 1200px;
+    --border-radius: 4px; /* Bordes rectos y sofisticados */
+    
+    /* Transiciones */
+    --transition-slow: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}

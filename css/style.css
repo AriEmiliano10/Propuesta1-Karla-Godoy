@@ -1,0 +1,610 @@
+/* 
+    Styles - Karla Godoy Premium Website
+    Concept: Minimalist, Scientific, Luxury
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text-main);
+    background-color: var(--color-off-white);
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* --- Estilos Clásicos e Inicialización de Animación de Entrada --- */
+.reveal {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* --- Typrography --- */
+h1, h2, h3 {
+    font-family: var(--font-titles);
+    font-weight: 500;
+}
+
+.editorial-title {
+    font-size: clamp(3rem, 6vw, 5rem);
+    line-height: 1.1;
+    color: var(--color-vino-oscuro);
+    margin-bottom: 2rem;
+}
+
+.section-subtitle {
+    font-family: var(--font-subtitles);
+    font-style: italic;
+    font-size: 1.5rem;
+    color: var(--color-cafe);
+    margin-bottom: 1rem;
+    display: block;
+}
+
+p {
+    font-size: 1.1rem;
+    color: var(--color-text-light);
+}
+
+/* --- Global Layout --- */
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+section {
+    padding: var(--section-padding);
+}
+
+/* --- Navbar (Logo Centrado de Lujo) --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 2.5rem 0;
+    transition: var(--transition-slow);
+}
+
+.navbar.scrolled {
+    padding: 1.2rem 0;
+    background: rgba(244, 241, 238, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 5px 20px rgba(0,0,0,0.02);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.logo-centered {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+}
+
+.logo-centered img {
+    height: 110px; /* Aumentado para protagonismo */
+    width: auto;
+    transition: var(--transition-slow);
+}
+
+.navbar.scrolled .logo-centered img {
+    height: 70px;
+}
+
+/* --- Navbar --- */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 2.5rem 0;
+    transition: var(--transition-slow);
+}
+
+.navbar.scrolled {
+    padding: 1.2rem 0;
+    background: rgba(244, 241, 238, 0.98);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+}
+
+.logo img {
+    height: 80px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 3.5rem;
+    list-style: none;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-text-main);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    opacity: 0.7;
+    transition: var(--transition-slow);
+}
+
+.nav-links a:hover {
+    opacity: 1;
+    color: var(--color-vino);
+}
+
+/* Control de visibilidad de imágenes responsivas */
+.hero-mobile-image-wrapper {
+    display: none !important;
+}
+
+.hero-desktop-image-wrapper {
+    display: flex !important;
+}
+
+/* --- Botones de Lujo --- */
+.hero-btns {
+    display: flex;
+    align-items: center;
+    gap: 3rem; /* Espaciado elegante entre el botón y el enlace */
+    margin-top: 2rem;
+    margin-bottom: 2.5rem; /* Separación de los indicadores */
+}
+
+.btn-primary-luxury {
+    background-color: var(--color-vino-oscuro);
+    color: #F4F1EE;
+    padding: 1.2rem 2.8rem;
+    text-decoration: none;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 500;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid var(--color-vino-oscuro);
+}
+
+.btn-primary-luxury:hover {
+    background-color: transparent;
+    color: var(--color-vino-oscuro);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.btn-text-luxury {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    text-decoration: none;
+    color: var(--color-cafe);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: var(--transition-slow);
+    opacity: 0.8;
+}
+
+.btn-text-luxury span {
+    border-bottom: 1px solid rgba(133, 102, 84, 0.3);
+    padding-bottom: 2px;
+    transition: var(--transition-slow);
+}
+
+.btn-text-luxury:hover {
+    opacity: 1;
+}
+
+.btn-text-luxury:hover span {
+    border-bottom-color: var(--color-vino);
+}
+
+.btn-text-luxury svg {
+    transition: transform 0.4s ease;
+}
+
+.btn-text-luxury:hover svg {
+    transform: translate(3px, -3px);
+}
+
+/* --- Hero Section (Layout Dividido con Imagen Visible) --- */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 160px 0 100px;
+    overflow: hidden;
+    background-color: #F4F1EE; 
+    background: radial-gradient(circle at 10% 20%, rgba(208, 189, 172, 0.1) 0%, #F4F1EE 100%);
+}
+
+/* --- Grid Animado en hover para Servicios --- */
+.service-item {
+    transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.service-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 70px rgba(79, 9, 17, 0.08) !important;
+}
+
+.service-item:hover img {
+    transform: scale(1.05);
+}
+
+/* --- Grid de Pasos para Metodología --- */
+.methodology-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.5rem;
+}
+
+.method-step:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.04) !important;
+}
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 110px 0 60px; /* Reducido drásticamente el padding superior e inferior de 160px/100px a 110px/60px */
+    overflow: hidden;
+    background-color: #F4F1EE; 
+    /* El gradiente radial ahora proyecta un aura de color rosa malva/vino muy sutil y cálida */
+    background: radial-gradient(circle at 75% 50%, rgba(145, 96, 102, 0.12) 0%, rgba(208, 189, 172, 0.1) 40%, #F4F1EE 100%);
+}
+
+/* Efecto de grano de papel premium para eliminar frialdad */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.04;
+    pointer-events: none;
+    background-image: url("https://www.transparenttextures.com/patterns/felt.png");
+    z-index: 1;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 7rem; /* Mayor espacio para que no se sienta apretado */
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-text {
+    flex: 1.15;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.editorial-title {
+    font-size: clamp(3.2rem, 5.2vw, 4.6rem); /* Ligeramente más compacto para mayor balance y altura */
+    line-height: 1.05;
+    color: var(--color-vino-oscuro);
+    margin-bottom: 1.8rem;
+}
+
+.hero-subtitle {
+    margin-bottom: 2rem;
+    max-width: 520px;
+    font-size: 1.1rem;
+    color: var(--color-cafe);
+    line-height: 1.6;
+}
+
+.hero-btns {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 2.8rem; /* Reducido de 4.5rem a 2.8rem para que los indicadores suban */
+}
+
+.hero-indicators {
+    display: flex;
+    justify-content: flex-start;
+    gap: 4.5rem;
+    padding-top: 2rem; /* Reducido de 3rem a 2rem */
+    border-top: 1px solid rgba(145, 96, 102, 0.2);
+    width: 100%;
+}
+
+.hero-image-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* Estilo de la imagen principal */
+.hero-image-raw {
+    width: 410px; /* Reducido de 440px a 410px para que suba y encaje perfectamente en la pantalla */
+    height: 540px; /* Reducido de 580px a 540px */
+    object-fit: cover;
+    box-shadow: 0 40px 80px rgba(79, 9, 17, 0.15);
+    position: relative;
+    z-index: 3;
+    border: 1px solid rgba(208, 189, 172, 0.4);
+}
+
+/* Marco asimétrico de lujo que inyecta color (Rosa Malva y Dorado) */
+.hero-image-container::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: -20px;
+    width: 410px;
+    height: 540px;
+    background-color: rgba(145, 96, 102, 0.08);
+    border: 1px solid var(--color-beige);
+    z-index: 1;
+    pointer-events: none;
+}
+
+.hero-image-container::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 410px;
+    height: 540px;
+    border: 1px solid var(--color-dorado);
+    opacity: 0.5;
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Toque de fondo artístico - Círculo difuminado con tono malva/dorado */
+.hero-image-blur-bg {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(145, 96, 102, 0.2) 0%, rgba(197, 160, 89, 0.1) 100%);
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
+    border-radius: 50%;
+}
+
+}
+
+/* --- FAQ Accordion Estilo de Lujo --- */
+.faq-item {
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.01);
+}
+
+.faq-item h4 {
+    transition: var(--transition-slow);
+}
+
+.faq-item:hover h4 {
+    color: var(--color-rosa-malva) !important;
+}
+
+.faq-item:hover {
+    background-color: rgba(254, 253, 252, 0.7) !important;
+    transform: translateY(-2px);
+    border-color: rgba(145, 96, 102, 0.3) !important;
+}
+    margin-top: 5rem;
+    display: flex;
+    gap: 5rem;
+    padding-top: 2rem;
+    position: relative;
+    border-top: 1px solid rgba(145, 96, 102, 0.25); /* Línea en Rosa Malva */
+}
+
+.indicator-item span {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--color-rosa-malva); /* Inyección de color en la etiqueta */
+    margin-bottom: 0.5rem;
+}
+
+.indicator-item strong {
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--color-vino-oscuro); /* El valor en Vino Oscuro */
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+    letter-spacing: 3px; /* Más espaciado para un look premium */
+    color: var(--color-cafe);
+    margin-bottom: 0.8rem;
+    opacity: 0.8;
+}
+
+.indicator-item strong {
+    font-family: var(--font-body); /* Cambiado de Ophelia a Body para contraste y modernidad */
+    font-weight: 400; /* Peso ligero para elegancia */
+    font-size: 1.1rem;
+    color: var(--color-text-main);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Pequeño punto decorativo tipo Aesop */
+.indicator-item strong::before {
+    content: "";
+    width: 4px;
+    height: 4px;
+    background: var(--color-dorado);
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.indicator-item span {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--color-cafe);
+}
+
+.indicator-item strong {
+    font-family: var(--font-subtitles);
+    font-size: 1.2rem;
+    color: var(--color-vino-oscuro);
+}
+
+/* --- Methodology --- */
+.methodology-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+.method-step {
+    padding: 2rem;
+    position: relative;
+}
+
+.method-step::after {
+    content: '';
+    position: absolute;
+    right: -1rem;
+    top: 50%;
+    width: 2rem;
+    height: 1px;
+    background: var(--color-beige);
+}
+
+.method-step:last-child::after {
+    display: none;
+}
+
+.step-num {
+    font-family: var(--font-titles);
+    font-size: 3rem;
+    color: var(--color-beige);
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* --- CTA Final --- */
+.cta-final {
+    background-color: var(--color-vino-oscuro);
+    color: var(--color-white);
+    text-align: center;
+    padding: 150px 0;
+}
+
+.cta-final h2 {
+    color: var(--color-white);
+    font-size: 4rem;
+}
+
+/* --- Footer --- */
+.footer {
+    padding: 80px 0 40px;
+    background-color: var(--color-off-white);
+    border-top: 1px solid var(--color-beige);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 4rem;
+}
+
+.footer-logo {
+    font-family: var(--font-titles);
+    font-size: 2rem;
+    color: var(--color-vino-oscuro);
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* --- FAQ Styles --- */
+.faq-container div h4 {
+    transition: var(--transition-slow);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-container div h4::after {
+    content: '+';
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+
+.faq-container div:hover h4 {
+    color: var(--color-vino);
+}
+
+/* --- Blog Post Hover --- */
+article img {
+    transition: var(--transition-slow);
+}
+
+article:hover img {
+    filter: brightness(0.9);
+    transform: scale(1.02);
+}
+
+/* --- Premium Buttons Alternative --- */
+.btn-outline {
+    padding: 1rem 2rem;
+    border: 1px solid var(--color-cafe);
+    color: var(--color-cafe);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    transition: var(--transition-slow);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-cafe);
+    color: var(--color-white);
+}
+
+/* --- Section Spacing for Editorial Feel --- */
+.editorial-spacing {
+    margin-top: 10rem;
+}

@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karla Godoy | Nutrición Basada en Ciencia y Bienestar Consciente</title>
+    <meta name="description" content="Bienestar diseñado para tu estilo de vida. Acompañamiento nutricional personalizado basado en evidencia científica.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;1,400&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="img/logo-dark.svg" alt="Karla Godoy Logo">
+            </a>
+            
+            <!-- Botón de Hamburguesa -->
+            <button class="menu-toggle" aria-label="Abrir Menú">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+            
+            <ul class="nav-links">
+                <li><a href="#sobre-mi">Especialista</a></li>
+                <li><a href="#metodologia">Método</a></li>
+                <li><a href="#servicios">Programas</a></li>
+                <li><a href="#agendar" class="btn-minimal">Agendar Consulta</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Imagen de Karla móvil colocada estratégicamente en el flujo de lectura (solo visible en orden móvil) -->
+                <div class="hero-image-container hero-mobile-image-wrapper">
+                    <div class="hero-image-blur-bg"></div>
+                    <img src="img/karla-godoy.jpg" alt="Karla Godoy" class="hero-image-raw">
+                </div>
+
+                <div class="hero-text">
+                    <span class="section-subtitle">Ciencia aplicada al bienestar.</span>
+                    <h1 class="editorial-title">Bienestar diseñado para tu estilo de vida.</h1>
+                    <p class="hero-subtitle">Transforma tu salud mediante un acompañamiento personalizado respaldado por evidencia científica y hábitos sostenibles.</p>
+                    
+                    <div class="hero-btns">
+                        <a href="#agendar" class="btn-primary-luxury">Agendar Sesión</a>
+                        <a href="#metodologia" class="btn-text-luxury">
+                            <span>Conoce mi metodología</span>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                        </a>
+                    </div>
+
+                    <div class="hero-indicators">
+                        <div class="indicator-item">
+                            <span>Modalidad</span>
+                            <strong>Consultoría Global</strong>
+                        </div>
+                        <div class="indicator-item">
+                            <span>Especialidad</span>
+                            <strong>Nutrición Clínica</strong>
+                        </div>
+                        <div class="indicator-item">
+                            <span>Certificación</span>
+                            <strong>Evidencia Científica</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen de Karla Escritorio (Oculta en Flujo Móvil) -->
+                <div class="hero-image-container hero-desktop-image-wrapper">
+                    <div class="hero-image-blur-bg"></div>
+                    <img src="img/karla-godoy.jpg" alt="Karla Godoy" class="hero-image-raw">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" style="background-color: var(--color-off-white);">
+        <div class="container">
+            <div class="hero-content" style="grid-template-columns: 1fr 1.2fr;">
+                <div class="hero-image reveal" style="background-image: url('img/karla-godoy.jpg'); box-shadow: -30px 30px 0px var(--color-rosa-malva);"></div>
+                <div class="hero-text reveal" style="padding-left: 3rem;">
+                    <span class="section-subtitle">Formación y Enfoque</span>
+                    <h2 class="editorial-title" style="font-size: 3.5rem;">Ciencia al servicio de tu cuerpo.</h2>
+                    <p>Soy <strong>Licenciada en Nutrición (Cédula Profesional)</strong> con una visión integral de la salud. Mi objetivo no es entregarte una dieta, sino herramientas educativas para que comprendas cómo nutrirte.</p>
+                    <p style="margin-top: 1rem;">Me especializo en nutrición clínica y deportiva, aplicando siempre los últimos avances en evidencia científica para garantizar resultados sostenibles.</p>
+                    
+                    <ul style="list-style: none; margin: 2rem 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <li style="color: var(--color-vino); font-family: var(--font-subtitles);">◆ Especialista en Clínica</li>
+                        <li style="color: var(--color-vino); font-family: var(--font-subtitles);">◆ Nutrición Deportiva</li>
+                        <li style="color: var(--color-vino); font-family: var(--font-subtitles);">◆ Control Terapéutico</li>
+                        <li style="color: var(--color-vino); font-family: var(--font-subtitles);">◆ Hábitos Sostenibles</li>
+                    </ul>
+
+                    <a href="#historia" class="btn-premium">Conoce mi historia</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- METODOLOGÍA -->
+    <section id="metodologia" style="background-color: #FAF9F6; position: relative;">
+        <!-- Toque artístico Fondo sutil -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.02; background-image: url('https://www.transparenttextures.com/patterns/felt.png'); pointer-events: none;"></div>
+        
+        <div class="container" style="position: relative; z-index: 2;">
+            <div style="text-align: center; margin-bottom: 5rem;" class="reveal">
+                <span class="section-subtitle">El camino estructurado hacia tu mejor versión</span>
+                <h2 class="editorial-title" style="font-size: clamp(2.5rem, 5vw, 3.8rem); line-height: 1.1;">Mi Metodología Científica</h2>
+                <div style="width: 80px; height: 1px; background-color: var(--color-dorado); margin: 2rem auto 0;"></div>
+            </div>
+            
+            <div class="methodology-grid">
+                <div class="method-step reveal" style="background-color: var(--color-white); padding: 3rem 2rem; border-radius: 4px; box-shadow: 0 15px 40px rgba(0,0,0,0.02); border-top: 3px solid var(--color-beige); transition: var(--transition-slow);">
+                    <span class="step-num" style="font-family: var(--font-titles); font-size: 3rem; color: var(--color-rosa-malva); display: block; margin-bottom: 1.5rem; opacity: 0.8;">01</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.4rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: 500;">Sesión de Diagnóstico</h3>
+                    <p style="font-size: 0.95rem; color: var(--color-text-light); line-height: 1.6;">Evaluación clínica profunda, antropometría, historial dietético y análisis de tu estilo de vida actual para saber exactamente de dónde partimos.</p>
+                </div>
+                <div class="method-step reveal" style="background-color: var(--color-white); padding: 3rem 2rem; border-radius: 4px; box-shadow: 0 15px 40px rgba(0,0,0,0.02); border-top: 3px solid var(--color-rosa-malva); transition: var(--transition-slow);">
+                    <span class="step-num" style="font-family: var(--font-titles); font-size: 3rem; color: var(--color-rosa-malva); display: block; margin-bottom: 1.5rem; opacity: 0.8;">02</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.4rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: 500;">Estrategia Bio-Individual</h3>
+                    <p style="font-size: 0.95rem; color: var(--color-text-light); line-height: 1.6;">Diseño de un plan de alimentación personalizado basado en tu bioquímica, gustos y horarios. Absolutamente nada de "dietas de cajón" o restrictivas.</p>
+                </div>
+                <div class="method-step reveal" style="background-color: var(--color-white); padding: 3rem 2rem; border-radius: 4px; box-shadow: 0 15px 40px rgba(0,0,0,0.02); border-top: 3px solid var(--color-dorado); transition: var(--transition-slow);">
+                    <span class="step-num" style="font-family: var(--font-titles); font-size: 3rem; color: var(--color-rosa-malva); display: block; margin-bottom: 1.5rem; opacity: 0.8;">03</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.4rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: 500;">Educación y Empoderamiento</h3>
+                    <p style="font-size: 0.95rem; color: var(--color-text-light); line-height: 1.6;">Te enseño a estructurar tus platos, elegir insumos y entender las etiquetas para que tomes el control absoluto de tu alimentación diaria.</p>
+                </div>
+                <div class="method-step reveal" style="background-color: var(--color-white); padding: 3rem 2rem; border-radius: 4px; box-shadow: 0 15px 40px rgba(0,0,0,0.02); border-top: 3px solid var(--color-vino-oscuro); transition: var(--transition-slow);">
+                    <span class="step-num" style="font-family: var(--font-titles); font-size: 3rem; color: var(--color-rosa-malva); display: block; margin-bottom: 1.5rem; opacity: 0.8;">04</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.4rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: 500;">Evolución y Ajuste Colectivo</h3>
+                    <p style="font-size: 0.95rem; color: var(--color-text-light); line-height: 1.6;">Sesiones periódicas de seguimiento para monitorear tu progreso, afinar detalles y realizar los ajustes necesarios según tus metas biomecánicas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- SERVICIOS BREVE (GRID ELEGANTE) -->
+    <section id="servicios" style="background-color: #F4F1EE; color: var(--color-vino-oscuro); position: relative; overflow: hidden; padding: 140px 0;">
+        <!-- Círculo de luz difusa ambiental en fondo para mayor riqueza de paleta -->
+        <div style="position: absolute; top: -10%; left: -10%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(145, 96, 102, 0.08) 0%, rgba(208, 189, 172, 0) 70%); filter: blur(80px); pointer-events: none; z-index: 1;"></div>
+        <div style="position: absolute; bottom: -10%; right: -10%; width: 500px; height: 500px; background: radial-gradient(circle, rgba(197, 160, 89, 0.06) 0%, rgba(208, 189, 172, 0) 70%); filter: blur(80px); pointer-events: none; z-index: 1;"></div>
+
+        <div class="container" style="position: relative; z-index: 2;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 5rem;" class="reveal">
+                <div>
+                    <span class="section-subtitle" style="color: var(--color-rosa-malva); font-weight: 500;">Programas de Acompañamiento</span>
+                    <h2 class="editorial-title" style="margin-bottom: 0; font-size: clamp(2.5rem, 5vw, 3.8rem); line-height: 1.1;">Servicios de Consulta</h2>
+                </div>
+                <p style="max-width: 420px; color: var(--color-cafe); font-size: 1.05rem; line-height: 1.6;">Atención especializada personalizada basada en evidencia científica y adaptada a objetivos metabólicos específicos.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem;">
+                <div class="service-item reveal" style="background: var(--color-white); padding: 1.5rem; border-radius: 4px; box-shadow: 0 25px 60px rgba(79, 9, 17, 0.02); transition: var(--transition-slow);">
+                    <div class="service-image-container" style="height: 380px; margin-bottom: 2rem; overflow: hidden; position: relative;">
+                        <img src="https://images.unsplash.com/photo-1490818387583-1baba5e638af?auto=format&fit=crop&q=80&w=800" alt="Consulta" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease;">
+                    </div>
+                    <span style="font-family: var(--font-body); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--color-rosa-malva); display: block; margin-bottom: 0.8rem;">Acompañamiento Base</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: normal;">Consulta Inicial</h3>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">Evaluación profunda de 60 minutos para establecer las bases de tu cambio, métricas antropométricas, diagnóstico clínico y diseño del primer plan.</p>
+                    <a href="#agendar" class="btn-minimal" style="font-weight: 600; font-size: 0.75rem;">Conocer Más</a>
+                </div>
+                <div class="service-item reveal" style="background: var(--color-white); padding: 1.5rem; border-radius: 4px; box-shadow: 0 25px 60px rgba(79, 9, 17, 0.02); transition: var(--transition-slow);">
+                    <div class="service-image-container" style="height: 380px; margin-bottom: 2rem; overflow: hidden; position: relative;">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=800" alt="Clinica" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease;">
+                    </div>
+                    <span style="font-family: var(--font-body); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--color-rosa-malva); display: block; margin-bottom: 0.8rem;">Especialidad Salud</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: normal;">Nutrición Clínica</h3>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">Tratamiento y prevención de patologías metabólicas (diabetes, hipertensión, problemas tiroideos o gastrointestinales) mediante nutrición de precisión.</p>
+                    <a href="#agendar" class="btn-minimal" style="font-weight: 600; font-size: 0.75rem;">Conocer Más</a>
+                </div>
+                <div class="service-item reveal" style="background: var(--color-white); padding: 1.5rem; border-radius: 4px; box-shadow: 0 25px 60px rgba(79, 9, 17, 0.02); transition: var(--transition-slow);">
+                    <div class="service-image-container" style="height: 380px; margin-bottom: 2rem; overflow: hidden; position: relative;">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=800" alt="Deportiva" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease;">
+                    </div>
+                    <span style="font-family: var(--font-body); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--color-rosa-malva); display: block; margin-bottom: 0.8rem;">Alto Rendimiento</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: normal;">Deporte y Composición</h3>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">Optimización de metas deportivas, desarrollo de masa muscular, reducción de porcentaje de grasa y mejora del rendimiento atlético.</p>
+                    <a href="#agendar" class="btn-minimal" style="font-weight: 600; font-size: 0.75rem;">Conocer Más</a>
+                </div>
+            </div>
+
+            <!-- Servicios adicionales (Fila 2) -->
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; margin-top: 3rem;">
+                <div class="service-item reveal" style="background: var(--color-white); padding: 1.5rem; border-radius: 4px; box-shadow: 0 25px 60px rgba(79, 9, 17, 0.02); transition: var(--transition-slow);">
+                    <div class="service-image-container" style="height: 380px; margin-bottom: 2rem; overflow: hidden; position: relative;">
+                        <img src="https://images.unsplash.com/photo-1494390248081-4e521a5940db?auto=format&fit=crop&q=80&w=800" alt="Control de peso" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease;">
+                    </div>
+                    <span style="font-family: var(--font-body); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--color-rosa-malva); display: block; margin-bottom: 0.8rem;">Cambio de Composición</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: normal;">Recomposición Corporal</h3>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">Estrategia orientada a la pérdida de grasa y ganancia de tejido muscular en paralelo de manera óptima, saludable y sostenible.</p>
+                    <a href="#agendar" class="btn-minimal" style="font-weight: 600; font-size: 0.75rem;">Conocer Más</a>
+                </div>
+                <div class="service-item reveal" style="background: var(--color-white); padding: 1.5rem; border-radius: 4px; box-shadow: 0 25px 60px rgba(79, 9, 17, 0.02); transition: var(--transition-slow);">
+                    <div class="service-image-container" style="height: 380px; margin-bottom: 2rem; overflow: hidden; position: relative;">
+                        <img src="https://images.unsplash.com/photo-1511688858344-185bf4ce2a63?auto=format&fit=crop&q=80&w=800" alt="Consulta Online" style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease;">
+                    </div>
+                    <span style="font-family: var(--font-body); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--color-rosa-malva); display: block; margin-bottom: 0.8rem;">Sin Fronteras</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1rem; font-weight: normal;">Consulta Online</h3>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.5rem;">Asesoría a distancia del más alto nivel con herramientas de monitoreo digital para pacientes en México y el resto del mundo.</p>
+                    <a href="#agendar" class="btn-minimal" style="font-weight: 600; font-size: 0.75rem;">Conocer Más</a>
+                </div>
+                <!-- Llamado de atención dinámico tipo caja corporativa de lujo -->
+                <div class="service-item reveal" style="background: linear-gradient(135deg, var(--color-vino-oscuro) 0%, #30040a 100%); padding: 3rem 2.5rem; border-radius: 4px; box-shadow: 0 25px 60px rgba(79, 9, 17, 0.15); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; border: 1px solid rgba(197, 160, 89, 0.25); position: relative; overflow: hidden;">
+                    <div style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: rgba(197, 160, 89, 0.1); border-radius: 50%; filter: blur(20px);"></div>
+                    <span style="font-family: var(--font-body); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 2px; color: var(--color-dorado); margin-bottom: 1.5rem; font-weight: 500;">Exclusivo para Empresas</span>
+                    <h3 style="font-family: var(--font-titles); font-size: 2rem; color: var(--color-white); margin-bottom: 1.2rem; font-weight: normal; line-height: 1.2;">Planes Corporativos</h3>
+                    <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; line-height: 1.6; margin-bottom: 2.5rem;">Talleres, consultorías grupales y planes de bienestar para equipos de alto desempeño que buscan optimizar su energía y enfoque.</p>
+                    <a href="#agendar" class="btn-primary-luxury" style="padding: 0.8rem 1.8rem; background-color: var(--color-dorado); border-color: var(--color-dorado); color: var(--color-vino-oscuro) !important; font-size: 0.75rem; border-radius: 4px !important; box-shadow: none;">Consultar Planes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- BENEFICIOS -->
+    <section id="beneficios" style="background-color: var(--color-off-white); padding: 140px 0; position: relative;">
+        <div class="container">
+            <div style="text-align: center; max-width: 800px; margin: 0 auto 6rem;" class="reveal">
+                <span class="section-subtitle" style="color: var(--color-rosa-malva);">¿Por qué elegir mi acompañamiento?</span>
+                <h2 class="editorial-title" style="font-size: clamp(2.5rem, 5vw, 3.8rem); line-height: 1.1;">Pilares de la Consulta de Innovación</h2>
+                <div style="width: 80px; height: 1px; background-color: var(--color-beige); margin: 2rem auto 0;"></div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 5rem 6rem;">
+                <div class="reveal" style="background: var(--color-white); padding: 3rem; border-radius: 4px; box-shadow: 0 15px 35px rgba(0,0,0,0.01); border-left: 4px solid var(--color-vino-oscuro);">
+                    <div style="margin-bottom: 0;">
+                        <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1.2rem; font-weight: normal;">Planes 100% personalizados</h3>
+                        <p style="font-size: 0.95rem; color: var(--color-text-light); line-height: 1.6; margin: 0;">No existen dos cuerpos idénticos. Por eso, diseñamos tu estrategia metabólica ignorando las tendencias genéricas de internet, centrándonos en tu bioquímica, rutinas familiares y objetivos concretos.</p>
+                    </div>
+                </div>
+                <div class="reveal" style="background: var(--color-white); padding: 3rem; border-radius: 4px; box-shadow: 0 15px 35px rgba(0,0,0,0.01); border-left: 4px solid var(--color-rosa-malva);">
+                    <div style="margin-bottom: 0;">
+                        <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1.2rem; font-weight: normal;">Nutrición sin restricciones</h3>
+                        <p style="font-size: 0.95rem; color: var(--color-text-light); line-height: 1.6; margin: 0;">La restricción extrema está científicamente comprobada como la principal causa de rebote. Trabajamos bajo un esquema de flexibilidad metabólica donde aprendes a disfrutar de la comida con libertad.</p>
+                    </div>
+                </div>
+                <div class="reveal" style="background: var(--color-white); padding: 3rem; border-radius: 4px; box-shadow: 0 15px 35px rgba(0,0,0,0.01); border-left: 4px solid var(--color-dorado);">
+                    <div style="margin-bottom: 0;">
+                        <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1.2rem; font-weight: normal;">Acompañamiento Clínico Continuo</h3>
+                        <p style="font-size: 0.95rem; color: var(--color-text-light); line-height: 1.6; margin: 0;">No estás solo en esto. Además de tus consultas presenciales u online, cuentas con canales de seguimiento prioritarios para resolver dudas biológicas, de compras en supermercados o ajustes metabólicos rápidos.</p>
+                    </div>
+                </div>
+                <div class="reveal" style="background: var(--color-white); padding: 3rem; border-radius: 4px; box-shadow: 0 15px 35px rgba(0,0,0,0.01); border-left: 4px solid var(--color-beige);">
+                    <div style="margin-bottom: 0;">
+                        <h3 style="font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-vino-oscuro); margin-bottom: 1.2rem; font-weight: normal;">Sostenibilidad en el Tiempo</h3>
+                        <p style="font-size: 0.95rem; color: var(--color-text-light); line-height: 1.6; margin: 0;">Mi máximo objetivo como especialista es que el día de mañana no me necesites. Te facilito herramientas educativas invaluables para que estructures tus elecciones alimenticias con criterio e independencia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- RESULTADOS / TESTIMONIOS (DISEÑO EDITORIAL) -->
+    <section id="resultados" style="background-color: var(--color-white); padding: 140px 0; position: relative;">
+        <div class="container">
+            <div style="display: flex; gap: 6rem; align-items: center;">
+                <div style="flex: 1.1;" class="reveal">
+                    <span class="section-subtitle" style="color: var(--color-rosa-malva);">Testimonios Reales</span>
+                    <h2 class="editorial-title" style="font-size: clamp(2.5rem, 5vw, 3.8rem); line-height: 1.1; margin-bottom: 2rem;">Historias de Cambio Real</h2>
+                    <div style="width: 60px; height: 1px; background-color: var(--color-dorado); margin-bottom: 3rem;"></div>
+                    
+                    <blockquote style="font-family: var(--font-subtitles); font-size: 2.2rem; line-height: 1.35; color: var(--color-vino-oscuro); font-style: italic;">
+                        "Trabajar con Karla cambió mi relación con la comida por completo. Por primera vez en mi vida, no siento que estoy a dieta, sino que estoy construyendo hábitos saludables que realmente puedo mantener. Mi energía y digestión están en su mejor punto histórico."
+                    </blockquote>
+                    <div style="margin-top: 2.5rem; display: flex; align-items: center; gap: 1.5rem;">
+                        <div style="width: 50px; height: 50px; border-radius: 50%; background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200'); background-size: cover;"></div>
+                        <div>
+                            <p style="font-family: var(--font-body); font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; font-size: 0.85rem; color: var(--color-vino-oscuro); margin: 0;">María Fernández</p>
+                            <span style="font-family: var(--font-body); font-size: 0.75rem; color: var(--color-rosa-malva);">Paciente de Recomposición Corporal (6 meses)</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="flex: 0.9;" class="reveal">
+                    <!-- Composición de Retratos asimétricos con la paleta de Karla -->
+                    <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 1.5rem; position: relative;">
+                        <!-- Fondo decorativo Rosa Malva difuso -->
+                        <div style="position: absolute; width: 300px; height: 300px; background: rgba(145, 96, 102, 0.1); border-radius: 50%; filter: blur(50px); top: 10%; left: 10%; z-index: 1;"></div>
+                        
+                        <div style="height: 380px; background-image: url('https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&q=80&w=600'); background-size: cover; border-radius: 40px 10px 40px 10px; border: 1px solid rgba(208, 189, 172, 0.4); box-shadow: 0 20px 40px rgba(0,0,0,0.03); position: relative; z-index: 2;"></div>
+                        <div style="height: 460px; background-image: url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=600'); background-size: cover; margin-top: -40px; border-radius: 10px 40px 10px 40px; border: 1px solid rgba(208, 189, 172, 0.4); box-shadow: 0 30px 60px rgba(79, 9, 17, 0.05); position: relative; z-index: 3;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- E-BOOKS -->
+    <section id="ebooks" style="background-color: var(--color-vino-oscuro); color: var(--color-white); padding: 140px 0; position: relative; overflow: hidden;">
+        <!-- Elementos decorativos abstractos de fondo en dorado y malva -->
+        <div style="position: absolute; top: -15%; right: -15%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(197, 160, 89, 0.08) 0%, rgba(79, 9, 17, 0) 70%); filter: blur(100px); pointer-events: none;"></div>
+        <div style="position: absolute; bottom: -15%; left: -15%; width: 600px; height: 600px; background: radial-gradient(circle, rgba(145, 96, 102, 0.1) 0%, rgba(79, 9, 17, 0) 70%); filter: blur(100px); pointer-events: none;"></div>
+        
+        <div class="container" style="position: relative; z-index: 2;">
+            <div style="text-align: center; margin-bottom: 6rem;" class="reveal">
+                <span class="section-subtitle" style="color: var(--color-beige); font-style: italic;">Recursos Digitales de Alto Valor</span>
+                <h2 class="editorial-title" style="color: var(--color-white); font-size: clamp(2.5rem, 5vw, 3.8rem); line-height: 1.1; margin-bottom: 2rem;">Inbound Health & Nutrition</h2>
+                <p style="color: rgba(255,255,255,0.7); max-width: 550px; margin: 0 auto; font-size: 1.05rem; line-height: 1.6;">Lleva la ciencia de la nutrición directo a tu cocina y aprendizaje diario con mis guías elaboradas en base a evidencia científica.</p>
+                <div style="width: 80px; height: 1px; background-color: var(--color-dorado); margin: 2rem auto 0;"></div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center;">
+                <div class="reveal" style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+                    <!-- Portada de Ebook Maquetada desde CSS (Lujo) -->
+                    <div class="ebook-card" style="width: 280px; height: 380px; background-color: #FAF9F6; box-shadow: 0 30px 60px rgba(0,0,0,0.3); border-radius: 4px 12px 12px 4px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; padding: 2.5rem; text-align: left; border-left: 12px solid var(--color-dorado);">
+                        <div style="position: absolute; top: 0; right: 0; width: 60px; height: 60px; background-color: rgba(197, 160, 89, 0.1); border-radius: 0 0 0 100%;"></div>
+                        <div>
+                            <span style="color: var(--color-rosa-malva); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 2px; font-family: var(--font-body); font-weight: 600;">E-Book Recomendado</span>
+                            <h4 style="color: var(--color-vino-oscuro); margin-top: 1.5rem; font-family: var(--font-titles); font-size: 2.2rem; line-height: 1.1; font-weight: normal;">Reset<br>Metabólico</h4>
+                            <p style="color: var(--color-cafe); font-size: 0.8rem; margin-top: 1rem; line-height: 1.4;">21 días para desinflamar e impulsar tu salud digestiva celular.</p>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid rgba(133, 102, 84, 0.15); padding-top: 1.5rem;">
+                            <span style="font-family: var(--font-titles); font-size: 1.1rem; color: var(--color-vino-oscuro);">Karla Godoy</span>
+                            <span style="font-family: var(--font-body); font-size: 0.65rem; color: var(--color-dorado); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Edición 2026</span>
+                        </div>
+                    </div>
+                    <h3 style="margin-top: 2.5rem; font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-white); font-weight: normal; margin-bottom: 0.8rem;">Guía Básica: Reset Metabólico</h3>
+                    <p style="color: rgba(255,255,255,0.7); max-width: 320px; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.8rem;">Estrategia nutricional de desinflamación hepática y de salud integral.</p>
+                    <a href="https://wa.me/525500000000?text=Hola%20Karla,%20me%20interesa%20adquirir%20el%20Ebook%20Reset%20Metabólico" target="_blank" rel="noopener noreferrer" class="btn-primary-luxury" style="background-color: var(--color-dorado) !important; border-color: var(--color-dorado) !important; color: var(--color-vino-oscuro) !important; font-size: 0.75rem; border-radius: 4px !important; box-shadow: none;">Adquirir Guía</a>
+                </div>
+                
+                <div class="reveal" style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+                    <!-- Portada de Ebook Cocina Consciente -->
+                    <div class="ebook-card" style="width: 280px; height: 380px; background-color: #FAF9F6; box-shadow: 0 30px 60px rgba(0,0,0,0.3); border-radius: 4px 12px 12px 4px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; padding: 2.5rem; text-align: left; border-left: 12px solid var(--color-rosa-malva);">
+                        <div style="position: absolute; top: 0; right: 0; width: 60px; height: 60px; background-color: rgba(145, 96, 102, 0.1); border-radius: 0 0 0 100%;"></div>
+                        <div>
+                            <span style="color: var(--color-dorado); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 2px; font-family: var(--font-body); font-weight: 600;">Recetario Premium</span>
+                            <h4 style="color: var(--color-vino-oscuro); margin-top: 1.5rem; font-family: var(--font-titles); font-size: 2.2rem; line-height: 1.1; font-weight: normal;">Nutrición<br>Consciente</h4>
+                            <p style="color: var(--color-cafe); font-size: 0.8rem; margin-top: 1rem; line-height: 1.4;">Recetas rápidas, balanceadas y sin culpas basadas en ciencia.</p>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid rgba(133, 102, 84, 0.15); padding-top: 1.5rem;">
+                            <span style="font-family: var(--font-titles); font-size: 1.1rem; color: var(--color-vino-oscuro);">Karla Godoy</span>
+                            <span style="font-family: var(--font-body); font-size: 0.65rem; color: var(--color-rosa-malva); font-weight: 600; text-transform: uppercase; letter-spacing: 1px;">Edición 2026</span>
+                        </div>
+                    </div>
+                    <h3 style="margin-top: 2.5rem; font-family: var(--font-titles); font-size: 1.8rem; color: var(--color-white); font-weight: normal; margin-bottom: 0.8rem;">Recetario Práctico Consciente</h3>
+                    <p style="color: rgba(255,255,255,0.7); max-width: 320px; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1.8rem;">Más de 50 ideas nutritivas y de fácil elaboración familiar.</p>
+                    <a href="https://wa.me/525500000000?text=Hola%20Karla,%20me%20interesa%20adquirir%20el%20Recetario%20Consciente" target="_blank" rel="noopener noreferrer" class="btn-primary-luxury" style="background-color: var(--color-dorado) !important; border-color: var(--color-dorado) !important; color: var(--color-vino-oscuro) !important; font-size: 0.75rem; border-radius: 4px !important; box-shadow: none;">Adquirir Guía</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- BLOG -->
+    <section id="blog">
+        <div class="container">
+            <div style="margin-bottom: 4rem;">
+                <span class="section-subtitle">Journal de Bienestar</span>
+                <h2 class="editorial-title">Artículos y Evidencia</h2>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem;">
+                <article class="reveal">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=400" alt="Blog 1" style="width: 100%; height: 250px; object-fit: cover; margin-bottom: 1.5rem;">
+                    <span style="color: var(--color-cafe); font-size: 0.8rem; text-transform: uppercase;">Ciencia</span>
+                    <h3 style="font-family: var(--font-subtitles); margin: 0.5rem 0 1rem;">Mitos del Ayuno Intermitente</h3>
+                    <p style="font-size: 0.95rem;">Lo que la ciencia realmente dice sobre dejar de comer por periodos prolongados...</p>
+                    <a href="#" style="color: var(--color-vino-oscuro); text-decoration: none; display: inline-block; margin-top: 1rem; font-weight: 600;">Leer más →</a>
+                </article>
+                <article class="reveal">
+                    <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&q=80&w=400" alt="Blog 2" style="width: 100%; height: 250px; object-fit: cover; margin-bottom: 1.5rem;">
+                    <span style="color: var(--color-cafe); font-size: 0.8rem; text-transform: uppercase;">Salud</span>
+                    <h3 style="font-family: var(--font-subtitles); margin: 0.5rem 0 1rem;">La importancia del sueño en la pérdida de grasa</h3>
+                    <p style="font-size: 0.95rem;">Cómo tu descanso nocturno afecta directamente tus hormonas del apetito...</p>
+                    <a href="#" style="color: var(--color-vino-oscuro); text-decoration: none; display: inline-block; margin-top: 1rem; font-weight: 600;">Leer más →</a>
+                </article>
+                <article class="reveal">
+                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=80&w=400" alt="Blog 3" style="width: 100%; height: 250px; object-fit: cover; margin-bottom: 1.5rem;">
+                    <span style="color: var(--color-cafe); font-size: 0.8rem; text-transform: uppercase;">Recetas</span>
+                    <h3 style="font-family: var(--font-subtitles); margin: 0.5rem 0 1rem;">3 Desayunos altos en proteína para tu jornada</h3>
+                    <p style="font-size: 0.95rem;">Opciones rápidas y deliciosas para empezar tu día con energía estable...</p>
+                    <a href="#" style="color: var(--color-vino-oscuro); text-decoration: none; display: inline-block; margin-top: 1rem; font-weight: 600;">Leer más →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" style="background-color: var(--color-beige); padding: 140px 0; position: relative;">
+        <!-- Fondo sutil granulado -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.03; background-image: url('https://www.transparenttextures.com/patterns/felt.png'); pointer-events: none;"></div>
+        
+        <div class="container" style="max-width: 900px; position: relative; z-index: 2;">
+            <div style="text-align: center; margin-bottom: 6rem;" class="reveal">
+                <span class="section-subtitle" style="color: var(--color-vino-oscuro);">Dudas Frecuentes</span>
+                <h2 class="editorial-title" style="font-size: clamp(2.5rem, 5vw, 3.8rem); line-height: 1.1; margin-bottom: 2rem;">Respuestas Basadas en Ciencia</h2>
+                <div style="width: 80px; height: 1px; background-color: var(--color-vino-oscuro); margin: 2rem auto 0; opacity: 0.3;"></div>
+            </div>
+            
+            <div class="faq-container" style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div class="faq-item reveal" style="background-color: rgba(254, 253, 252, 0.4); border: 1px solid rgba(133, 102, 84, 0.15); border-radius: 8px; padding: 2.2rem; transition: var(--transition-slow);">
+                    <h4 style="font-family: var(--font-titles); font-size: 1.4rem; color: var(--color-vino-oscuro); cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; font-weight: normal;">
+                        ¿Cómo es la primera consulta y qué incluye?
+                        <span style="font-size: 1.5rem; color: var(--color-rosa-malva);">+</span>
+                    </h4>
+                    <p style="margin-top: 1.5rem; font-size: 1rem; color: var(--color-text-light); line-height: 1.6; display: block; border-top: 1px solid rgba(133, 102, 84, 0.1); padding-top: 1.5rem;">
+                        Nuestra primera sesión dura aproximadamente 60 minutos. Realizamos un análisis clínico integral, evaluación antropométrica avanzada, revisión de estudios de laboratorio y hábitos de descanso. Con esto, diseñamos tu primera estrategia nutricional totalmente personalizada.
+                    </p>
+                </div>
+                
+                <div class="faq-item reveal" style="background-color: rgba(254, 253, 252, 0.4); border: 1px solid rgba(133, 102, 84, 0.15); border-radius: 8px; padding: 2.2rem; transition: var(--transition-slow);">
+                    <h4 style="font-family: var(--font-titles); font-size: 1.4rem; color: var(--color-vino-oscuro); cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; font-weight: normal;">
+                        ¿Necesito comprar suplementos obligatoriamente?
+                        <span style="font-size: 1.5rem; color: var(--color-rosa-malva);">+</span>
+                    </h4>
+                    <p style="margin-top: 1.5rem; font-size: 1rem; color: var(--color-text-light); line-height: 1.6; display: block; border-top: 1px solid rgba(133, 102, 84, 0.1); padding-top: 1.5rem;">
+                        Absolutamente no. Mi enfoque prioriza siempre los alimentos reales como base de la salud. De ser necesario y bajo criterio basado puramente en evidencia científica (como déficit de vitamina D, hierro, etc.), evaluaremos suplementos específicos, pero nunca serán obligatorios ni una condición de tu plan.
+                    </p>
+                </div>
+
+                <div class="faq-item reveal" style="background-color: rgba(254, 253, 252, 0.4); border: 1px solid rgba(133, 102, 84, 0.15); border-radius: 8px; padding: 2.2rem; transition: var(--transition-slow);">
+                    <h4 style="font-family: var(--font-titles); font-size: 1.4rem; color: var(--color-vino-oscuro); cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin: 0; font-weight: normal;">
+                        ¿Cómo funciona la consulta en modalidad Online?
+                        <span style="font-size: 1.5rem; color: var(--color-rosa-malva);">+</span>
+                    </h4>
+                    <p style="margin-top: 1.5rem; font-size: 1rem; color: var(--color-text-light); line-height: 1.6; display: block; border-top: 1px solid rgba(133, 102, 84, 0.1); padding-top: 1.5rem;">
+                        La experiencia online es idéntica en calidad a la presencial. Nos conectamos por videollamada de alta definición para realizar la asesoría. Para las métricas físicas, te enviaré un instructivo claro para tomar medidas en casa o trabajaremos con objetivos metabólicos definidos (energía, rendimiento diario y laboratorios).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CTA FINAL (EXISTENTE) -->
+
+    <!-- CTA FINAL -->
+    <section class="cta-final" id="agendar">
+        <div class="container reveal">
+            <img src="img/logo-light.svg" alt="Karla Godoy Logo White" style="height: 100px; width: auto; margin-bottom: 2rem; filter: brightness(0) invert(1);">
+            <span class="section-subtitle" style="color: var(--color-beige);">Da el primer paso hoy</span>
+            <h2 class="editorial-title">Tu bienestar comienza con una decisión.</h2>
+            <div style="margin-top: 3rem;">
+                <a href="#" class="btn-premium" style="background-color: var(--color-white); color: var(--color-vino-oscuro);">Agenda tu consulta</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <a href="#" class="footer-logo">
+                        <img src="img/logo-dark.svg" alt="Karla Godoy" style="height: 80px; width: auto; margin-bottom: 1rem;">
+                    </a>
+                    <p style="max-width: 300px;">Nutrición basada en ciencia y ética profesional para marcas y personas que buscan la excelencia en su salud.</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px;">Links</h4>
+                    <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.8rem;">
+                        <li><a href="#" style="text-decoration: none; color: var(--color-text-light); font-size: 0.9rem;">Aviso de Privacidad</a></li>
+                        <li><a href="#" style="text-decoration: none; color: var(--color-text-light); font-size: 0.9rem;">Términos y Condiciones</a></li>
+                        <li><a href="#" style="text-decoration: none; color: var(--color-text-light); font-size: 0.9rem;">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px;">Contacto</h4>
+                    <p style="font-size: 0.9rem;">WhatsApp: +52 (55) 0000 0000</p>
+                    <p style="font-size: 0.9rem;">hola@karlagodoy.com</p>
+                </div>
+                <div>
+                    <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px;">Siguenos</h4>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="#" style="color: var(--color-vino-oscuro); text-decoration: none;">Instagram</a>
+                        <a href="#" style="color: var(--color-vino-oscuro); text-decoration: none;">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div style="margin-top: 5rem; padding-top: 2rem; border-top: 1px solid rgba(133, 102, 84, 0.1); text-align: center; font-size: 0.8rem; color: var(--color-cafe);">
+                &copy; 2026 Karla Godoy | Desarrollado por Agencia Premium
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTONES FLOTANTES DE ACCIÓN MÓVIL -->
+    <div class="floating-container">
+        <a href="tel:+525500000000" class="fab-button fab-phone" aria-label="Llamar">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.79 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+        </a>
+        <a href="https://wa.me/525500000000" class="fab-button fab-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

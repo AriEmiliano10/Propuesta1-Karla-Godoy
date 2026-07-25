@@ -1,0 +1,57 @@
+/* 
+    Animations - Karla Godoy
+    Uso de GSAP y transiciones CSS nativas
+*/
+
+.reveal {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+.fade-in {
+    animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Hover Effects Premium */
+.service-item {
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition-slow);
+}
+
+.service-item:hover {
+    transform: translateY(-10px);
+}
+
+.service-image-container {
+    overflow: hidden;
+}
+
+.service-image-container img {
+    transition: transform 1.2s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.service-item:hover img {
+    transform: scale(1.05);
+}
+
+/* Efecto de línea dorada en hover */
+.nav-links a::after {
+    content: '';
+    display: block;
+    width: 0;
+    height: 1px;
+    background: var(--color-dorado);
+    transition: width 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
